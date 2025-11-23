@@ -1,0 +1,52 @@
+{
+  "name": "blockchain-marketplace",
+  "version": "1.0.0",
+  "description": "Blockchain marketplace for trading assets with ERC1155 tokens",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "test:coverage": "hardhat coverage",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "deploy:mumbai": "hardhat run scripts/deploy.js --network polygonMumbai",
+    "deploy:polygon": "hardhat run scripts/deploy.js --network polygon",
+    "deploy:sepolia": "hardhat run scripts/deploy.js --network sepolia",
+    "interact:local": "hardhat run scripts/interact.js --network localhost",
+    "node": "hardhat node",
+    "clean": "hardhat clean",
+    "verify:mumbai": "hardhat verify --network polygonMumbai",
+    "verify:polygon": "hardhat verify --network polygon"
+  },
+  "keywords": [
+    "blockchain",
+    "marketplace",
+    "erc1155",
+    "solidity",
+    "hardhat",
+    "ethereum",
+    "polygon"
+  ],
+  "author": "",
+  "license": "",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-network-helpers": "^1.0.0",
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "@typechain/ethers-v6": "^0.5.0",
+    "@typechain/hardhat": "^9.0.0",
+    "@types/chai": "^4.2.0",
+    "@types/mocha": "^10.0.0",
+    "chai": "^4.3.10",
+    "hardhat": "^2.19.0",
+    "hardhat-gas-reporter": "^1.0.8",
+    "solidity-coverage": "^0.8.0",
+    "typechain": "^8.3.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3",
+    "dotenv": "^16.3.1",
+    "ethers": "^6.9.0"
+  }
+}
